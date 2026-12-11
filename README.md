@@ -16,11 +16,17 @@ npx wrangler deploy
 
 Dirección de prueba: https://total-english.totalenglish-site.workers.dev
 
-### Conectar el dominio (todavía no hecho)
+### Dominio
 
-1. En Cloudflare: **Workers & Pages → total-english → Settings → Domains & Routes → Add → Custom domain**, y agregá `totalenglish.com.ar` y `www.totalenglish.com.ar`.
-2. Si Cloudflare avisa que ya existen registros para el dominio (los que apuntan a Framer), borrá solo esos registros A/CNAME. **No toques los registros MX ni TXT** del correo (Titan).
-3. Recién cuando el sitio ande en el dominio, cancelá el plan de Framer y desconectá el dominio ahí.
+`totalenglish.com.ar` y `www.totalenglish.com.ar` están conectados como dominios propios del Worker (ver `routes` en `wrangler.jsonc`). Los registros MX y TXT del correo (Titan) no se tocaron.
+
+## Ajustes propios sobre el export de Framer
+
+Están en `_te/enhance.css` y `_te/enhance.js`, y se cargan desde los dos `index.html`:
+
+- Cards de servicios apiladas con scroll en tablet y celular, a 16px de los bordes en celular.
+- Animación de entrada igual para el título y el texto de cada sección (las listas de textos están al principio de `enhance.js`; si cambiás un título, actualizalo ahí).
+- Testimonios en celular: scroll horizontal manual en lugar de moverse con el scroll de la página.
 
 ## Editar
 
