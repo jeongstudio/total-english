@@ -27,6 +27,14 @@
   .framer-nPOxo.framer-72rtr7 > .framer-1awhxet {
     height: auto !important;
   }
+  /* Preguntas frecuentes: la lista tenía un alto fijo calculado con todo cerrado.
+     Al abrir una respuesta, el texto quedaba debajo de la sección siguiente. */
+  .framer-nPOxo .framer-8l3abm,
+  .framer-nPOxo .framer-1jn2ygd,
+  .framer-nPOxo .framer-1takokv,
+  .framer-nPOxo .framer-1xly332 {
+    height: auto !important;
+  }
   .framer-nPOxo.framer-72rtr7 > [data-framer-name="wrapper-filled"],
   .framer-nPOxo.framer-72rtr7 > .framer-1mq7mep {
     flex: 0 0 auto !important;
