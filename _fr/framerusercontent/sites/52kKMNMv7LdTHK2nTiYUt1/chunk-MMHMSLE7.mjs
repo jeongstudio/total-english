@@ -1,0 +1,2 @@
+import{a as t}from"./chunk-3CGZMVXX.mjs";function r(e,a){return{bodyClassName:"framer-body-WKT7j0VW9",breakpoints:[{hash:"17lo660"}],description:t(e,a).description,elements:{},title:t(e,a).title||"Success",viewport:"width=1200"}}var d=1,m={exports:{metadataVersion:{type:"variable",annotations:{framerContractVersion:"1"}},default:{type:"function",annotations:{framerContractVersion:"1"}},__FramerMetadata__:{type:"variable"}}};export{r as a,d as b,m as c};
+//# sourceMappingURL=chunk-MMHMSLE7.mjs.map
