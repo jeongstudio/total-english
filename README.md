@@ -1,8 +1,8 @@
 # Total English: sitio estático
 
-Copia estática de totalenglish.com.ar, exportada desde Framer. No necesita build: son solo archivos HTML, JS, imágenes y fuentes.
+Copia estática de la home de totalenglish.com.ar, exportada desde Framer. No necesita build: son solo archivos HTML, JS, imágenes y fuentes.
 
-- Páginas en inglés en `/` y en español en `/es/`
+- Solo la home (`/` y `/es/`) y una página de error propia (`404.html`)
 - Los archivos que antes servía Framer están en `_fr/`
 
 ## Publicar en Cloudflare Pages (gratis)
