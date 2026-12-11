@@ -1,0 +1,8 @@
+.git
+.gitignore
+.DS_Store
+README.md
+tools
+wrangler.jsonc
+.assetsignore
+.wrangler
